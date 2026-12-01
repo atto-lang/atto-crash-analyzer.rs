@@ -25,3 +25,7 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 Addresses must already be rebased into the supplied symbol map. Crash dump parsing, debug line tables and async-stack reconstruction are future work.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
